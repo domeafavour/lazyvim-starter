@@ -1,5 +1,21 @@
 return {
   "nvim-neo-tree/neo-tree.nvim",
+  keys = {
+    {
+      "<leader>e",
+      function()
+        require("neo-tree.command").execute({ toggle = true, dir = LazyVim.root.git() })
+      end,
+      desc = "Explorer NeoTree (Monorepo Root)",
+    },
+    {
+      "<leader>fe",
+      function()
+        require("neo-tree.command").execute({ toggle = true, dir = LazyVim.root.git() })
+      end,
+      desc = "Explorer NeoTree (Monorepo Root)",
+    },
+  },
   opts = {
     filesystem = {
       filtered_items = {
